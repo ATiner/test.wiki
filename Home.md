@@ -1,3 +1,3 @@
 Welcome to the test wiki!
 
-[[This is a link][Link]]
+[[This is a link|Link]]
